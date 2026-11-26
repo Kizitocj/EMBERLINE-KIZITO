@@ -1,0 +1,145 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin:0
+}
+
+body{
+    font-family: sans-serif;
+}
+
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 1rem;
+    background-color: antiquewhite;
+    height: 50px;
+    padding: px;
+}
+
+.logo h2{
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.navs ul{
+    display: flex;
+    gap: 30px;
+}
+
+.navs li, a{
+    text-decoration: none;
+    list-style: none;
+    color: black;
+}
+
+.header button{
+    border-radius: 15px;
+    background-color: brown;
+    color: white;
+    border: none;
+    width: 100px;
+    height: 30px;
+}
+
+.first-sec{
+    display: flex;
+    background-image: url(../IMG/hero.jpg);
+    object-fit: contain;
+    height: 400px;
+    color: white;
+    padding: 50px;
+    padding-left: 157px;
+}
+
+.hero h6, h2, p{
+    margin-top: 17px;
+}
+
+.hero h6{
+    color: tomato;
+}
+
+.hero h2{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.hero button{
+    margin-top: 17px;
+    border-radius: 12px;
+    width: 130px;
+    height: 30px;
+    border: none;
+}
+
+.time{
+    position: relative;
+    top: 80%;
+    left: 40%;
+
+}
+
+.second-sec{
+    background-color: rgb(250, 235, 215);
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.container span{
+    border: 1px solid black;
+    display: inline-block;
+    width: 285px;
+}
+
+.container h3, h4{
+    margin-top: 8px;
+}
+
+.container h4{
+    color: tomato;
+}
+
+.container p{
+    font-size: 14px;
+}
+
+.beans-con{
+    display: flex;
+    /* justify-content: space-around; */
+    gap: 90px;
+    margin-top: 30px;
+    margin-left: 80px;
+}
+
+.beans-img img{
+    width: 450px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.beans-info{
+    margin-top: 40px;
+}
+
+.beans-info h2{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.beans-info span a{
+    display: inline-block;
+    margin-top: 15px;
+    color: tomato;
+}
+
+
+
+
